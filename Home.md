@@ -1,2 +1,2 @@
 Welcome to the G2G wiki!
-![HOW](<a href="https://ibb.co/hPu8k5"><img src="https://preview.ibb.co/gNAQXk/SS.png" alt="SS" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>photo sharing sites no sign up</a><br />)
+![HOW](http://imgur.com/a/n1mj4)
