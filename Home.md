@@ -1,2 +1,2 @@
 Welcome to the G2G wiki!
-![HOW](https://www.flickr.com/photos/134619252@N06/35385439596/in/dateposted/)
+![HOW](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1A980ySiWe4d3b6XnHw2DO8Fn6cS9QBKXw7eyCQgQ2oeAL7DrQkxf_wA)
